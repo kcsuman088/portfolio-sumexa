@@ -3,6 +3,7 @@
 import { zodResolver } from "@hookform/resolvers/zod";
 import { Send } from "lucide-react";
 import { useSearchParams } from "next/navigation";
+import type { BaseSyntheticEvent } from "react";
 import { useEffect, useState } from "react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
@@ -40,18 +41,23 @@ export function ContactForm() {
     }
   }, [searchParams, setValue]);
 
-  async function onSubmit(values: ContactValues) {
+  async function onSubmit(values: ContactValues, event?: BaseSyntheticEvent) {
+    void values;
     setStatus("idle");
-    const response = await fetch("/api/contact", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(values)
-    });
-    setStatus(response.ok ? "success" : "error");
+    const form = event?.target as HTMLFormElement | undefined;
+    form?.submit();
   }
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} className="grid gap-4">
+    <form
+      action="https://formsubmit.co/suman.kc0888@gmail.com"
+      method="POST"
+      onSubmit={handleSubmit(onSubmit)}
+      className="grid gap-4"
+    >
+      <input type="hidden" name="_subject" value="New sumeXa website inquiry" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="_captcha" value="false" />
       {[
         ["fullName", "Full Name"],
         ["email", "Email"],
