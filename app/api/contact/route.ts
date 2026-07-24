@@ -23,7 +23,7 @@ export async function POST(request: Request) {
 
   const data = parsed.data;
   const html = `
-    <h2>New sumeXa inquiry</h2>
+    <h2>New sumeXsa inquiry</h2>
     <p><strong>Name:</strong> ${data.fullName}</p>
     <p><strong>Email:</strong> ${data.email}</p>
     <p><strong>Phone:</strong> ${data.phone}</p>
@@ -47,7 +47,7 @@ export async function POST(request: Request) {
     await transporter.sendMail({
       from: process.env.SMTP_FROM || process.env.SMTP_USER,
       to: process.env.CONTACT_TO || brand.email,
-      subject: `New sumeXa inquiry: ${data.service}`,
+      subject: `New sumeXsa inquiry: ${data.service}`,
       replyTo: data.email,
       html
     });

@@ -7,7 +7,7 @@ import { brand, socials } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contact sumeXa for a free SEO audit, AI marketing strategy, Meta Ads, automation, or business consultation.",
+  description: "Contact sumeXsa for a free SEO audit, AI marketing strategy, Meta Ads, automation, or business consultation.",
   alternates: { canonical: "/contact" }
 };
 
@@ -16,7 +16,7 @@ export default function ContactPage() {
     <>
       <PageHero
         eyebrow="Contact"
-        title="Tell sumeXa where growth feels stuck."
+        title="Tell sumeXsa where growth feels stuck."
         text="Share your goals, current marketing challenge, and the service you want to explore. Suman will respond with the next best step."
       />
       <section className="pb-24">

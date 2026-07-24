@@ -7,7 +7,7 @@ import { blogPosts } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: "AI marketing, SEO, paid ads, funnels, and growth strategy insights from sumeXa.",
+  description: "AI marketing, SEO, paid ads, funnels, and growth strategy insights from sumeXsa.",
   alternates: { canonical: "/blog" }
 };
 

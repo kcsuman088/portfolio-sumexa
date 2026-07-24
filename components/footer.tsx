@@ -12,10 +12,10 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-3">
               <span className="grid h-12 w-16 place-items-center overflow-hidden rounded-2xl bg-white shadow-sm">
-                <Image src="/sumexa-logo-cropped.png" alt="sumeXa logo" width={60} height={38} className="h-9 w-14 object-contain" />
+                <Image src="/sumexa-logo-cropped.png" alt="sumeXsa logo" width={60} height={38} className="h-9 w-14 object-contain" />
               </span>
               <span className="font-display text-2xl font-bold">
-                sume<span className="text-3xl text-primary">X</span>a
+                sume<span className="text-3xl text-primary">X</span>sa
               </span>
             </div>
             <p className="mt-5 max-w-sm text-sm leading-7 text-ink/65">
@@ -63,7 +63,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-10 flex flex-col justify-between gap-3 border-t border-primary/10 pt-6 text-sm text-ink/55 sm:flex-row">
-          <p>Copyright {new Date().getFullYear()} sumeXa. All rights reserved.</p>
+          <p>Copyright {new Date().getFullYear()} sumeXsa. All rights reserved.</p>
           <Link href="/privacy-policy" className="hover:text-primary">Privacy Policy</Link>
         </div>
       </Container>

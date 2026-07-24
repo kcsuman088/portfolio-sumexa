@@ -28,6 +28,7 @@ export function ContactForm() {
     register,
     handleSubmit,
     setValue,
+    reset,
     formState: { errors, isSubmitting }
   } = useForm<ContactValues>({
     resolver: zodResolver(contactSchema),
@@ -45,17 +46,38 @@ export function ContactForm() {
     void values;
     setStatus("idle");
     const form = event?.target as HTMLFormElement | undefined;
-    form?.submit();
+
+    if (!form) {
+      setStatus("error");
+      return;
+    }
+
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/suman.kc0888@gmail.com", {
+        method: "POST",
+        headers: {
+          Accept: "application/json"
+        },
+        body: new FormData(form)
+      });
+
+      if (!response.ok) {
+        throw new Error("FormSubmit request failed");
+      }
+
+      setStatus("success");
+      reset({ service: "" });
+    } catch {
+      setStatus("error");
+    }
   }
 
   return (
     <form
-      action="https://formsubmit.co/suman.kc0888@gmail.com"
-      method="POST"
       onSubmit={handleSubmit(onSubmit)}
       className="grid gap-4"
     >
-      <input type="hidden" name="_subject" value="New sumeXa website inquiry" />
+      <input type="hidden" name="_subject" value="New sumeXsa website inquiry" />
       <input type="hidden" name="_template" value="table" />
       <input type="hidden" name="_captcha" value="false" />
       {[
@@ -91,7 +113,7 @@ export function ContactForm() {
       >
         {isSubmitting ? "Sending..." : "Send Message"} <Send className="h-4 w-4" />
       </button>
-      {status === "success" && <p className="rounded-3xl bg-blueSoft px-4 py-3 text-sm font-bold text-ink">Thank you. Your message has been received.</p>}
+      {status === "success" && <p className="rounded-3xl bg-blueSoft px-4 py-3 text-sm font-bold text-ink">Thank you. Your message has been received. sumeXsa will reach out soon with the next best step.</p>}
       {status === "error" && <p className="rounded-3xl bg-pinkSoft px-4 py-3 text-sm font-bold text-ink">Something went wrong. Please email directly at suman.kc0888@gmail.com.</p>}
     </form>
   );

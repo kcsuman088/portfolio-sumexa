@@ -7,7 +7,7 @@ import { brand } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "About Suman KC",
-  description: "Meet Suman KC, AI Marketing Expert and Marketing Consultant behind sumeXa in Kathmandu, Nepal.",
+  description: "Meet Suman KC, AI Marketing Expert and Marketing Consultant behind sumeXsa in Kathmandu, Nepal.",
   alternates: { canonical: "/about" }
 };
 
@@ -15,7 +15,7 @@ const timeline = [
   { year: "2019", title: "Marketing foundation", text: "Started building hands-on experience across content, design, SEO, and digital campaigns." },
   { year: "2021", title: "Performance focus", text: "Shifted deeper into funnels, paid ads, analytics, and measurable acquisition strategy." },
   { year: "2024", title: "AI acceleration", text: "Integrated AI workflows into research, creative testing, automation, and campaign optimization." },
-  { year: "Now", title: "sumeXa", text: "Helping businesses turn scattered marketing into clear, conversion-focused growth systems." }
+  { year: "Now", title: "sumeXsa", text: "Helping businesses turn scattered marketing into clear, conversion-focused growth systems." }
 ];
 
 const skills = ["SEO Strategy", "AI Workflows", "Meta Ads", "Automation", "Conversion Funnels", "Marketing Consulting", "Creative Direction", "Analytics"];
@@ -55,7 +55,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About"
         title={`${brand.owner} builds marketing systems where creativity meets AI.`}
-        text="sumeXa exists for businesses that want modern strategy, clearer execution, and better decisions without drowning in marketing noise."
+        text="sumeXsa exists for businesses that want modern strategy, clearer execution, and better decisions without drowning in marketing noise."
       />
       <section className="pb-24">
         <Container className="grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">

@@ -30,10 +30,10 @@ export function Navbar() {
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-6 lg:px-8">
         <Link href="/" className="focus-ring flex items-center gap-3 rounded-full">
           <span className="grid h-12 w-16 place-items-center overflow-hidden rounded-2xl bg-white shadow-glow">
-            <Image src="/sumexa-logo-cropped.png" alt="sumeXa logo" width={60} height={38} className="h-9 w-14 object-contain" priority />
+            <Image src="/sumexa-logo-cropped.png" alt="sumeXsa logo" width={60} height={38} className="h-9 w-14 object-contain" priority />
           </span>
           <span className="font-display text-2xl font-bold text-ink">
-            sume<span className="text-3xl text-primary">X</span>a
+            sume<span className="text-3xl text-primary">X</span>sa
           </span>
         </Link>
 

@@ -16,7 +16,7 @@ export default function HomePage() {
               Turn quiet traffic into <span className="gradient-text">customers with AI-led marketing.</span>
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-ink/70">
-              sumeXa helps ambitious businesses grow with SEO, Meta Ads, automation, and conversion strategy built for measurable demand.
+              sumeXsa helps ambitious businesses grow with SEO, Meta Ads, automation, and conversion strategy built for measurable demand.
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <ButtonLink href="/contact?service=business-consultation">Book Consultation</ButtonLink>
@@ -121,7 +121,7 @@ export default function HomePage() {
       <section className="py-20">
         <Container>
           <FadeIn className="text-center">
-            <SectionLabel>Why Choose sumeXa</SectionLabel>
+            <SectionLabel>Why Choose sumeXsa</SectionLabel>
             <h2 className="mx-auto max-w-3xl font-display text-4xl font-bold sm:text-5xl">Premium thinking, practical execution, visible momentum.</h2>
           </FadeIn>
           <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">

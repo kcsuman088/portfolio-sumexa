@@ -5,7 +5,7 @@ import { services } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Explore sumeXa services including SEO optimization, AI marketing, Meta Ads, email marketing, graphic design, strategy, consultation, and automation.",
+  description: "Explore sumeXsa services including SEO optimization, AI marketing, Meta Ads, email marketing, graphic design, strategy, consultation, and automation.",
   alternates: { canonical: "/services" }
 };
 

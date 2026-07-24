@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 
 export const brand = {
-  name: "sumeXa",
+  name: "sumeXsa",
   owner: "Suman KC",
   role: "AI Marketing Expert & Marketing Consultant",
   email: "suman.kc0888@gmail.com",
@@ -186,8 +186,6 @@ export const serviceQueryMap: Record<string, string> = {
 };
 
 export const socials = [
-  { label: "LinkedIn", href: "https://www.linkedin.com" },
-  { label: "Facebook", href: "https://www.facebook.com" },
-  { label: "Instagram", href: "https://www.instagram.com" },
-  { label: "X", href: "https://x.com" }
+  { label: "Instagram", href: "https://www.instagram.com/confused.since_birth/?hl=en" },
+  { label: "Discord", href: "https://discord.gg/gekdmCQpM" }
 ];

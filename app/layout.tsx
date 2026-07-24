@@ -13,24 +13,24 @@ const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "sumeXa | AI Marketing Expert in Kathmandu",
-    template: "%s | sumeXa"
+    default: "sumeXsa | AI Marketing Expert in Kathmandu",
+    template: "%s | sumeXsa"
   },
-  description: "sumeXa helps businesses grow faster with AI-powered SEO, Meta Ads, automation, funnels, and marketing consulting by Suman KC.",
-  keywords: ["AI marketing expert Nepal", "SEO consultant Kathmandu", "Meta Ads consultant", "sumeXa", "Suman KC"],
+  description: "sumeXsa helps businesses grow faster with AI-powered SEO, Meta Ads, automation, funnels, and marketing consulting by Suman KC.",
+  keywords: ["AI marketing expert Nepal", "SEO consultant Kathmandu", "Meta Ads consultant", "sumeXsa", "Suman KC"],
   authors: [{ name: brand.owner }],
   alternates: { canonical: "/" },
   openGraph: {
-    title: "sumeXa | AI Marketing Expert & Marketing Consultant",
+    title: "sumeXsa | AI Marketing Expert & Marketing Consultant",
     description: "Premium AI marketing consulting for SEO, Meta Ads, automation, and growth strategy.",
     url: siteUrl,
-    siteName: "sumeXa",
+    siteName: "sumeXsa",
     locale: "en_US",
     type: "website"
   },
   twitter: {
     card: "summary_large_image",
-    title: "sumeXa | AI Marketing Expert",
+    title: "sumeXsa | AI Marketing Expert",
     description: "Grow faster with AI-powered marketing strategies by Suman KC."
   },
   robots: { index: true, follow: true }
